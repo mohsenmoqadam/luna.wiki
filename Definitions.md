@@ -1,14 +1,12 @@
 Draft
 ====
-On this page, I do all the definitions. These create more clearness on scripts and it will help to bring closer the common mind and language.
+On this page, I do all the definitions. These create more clarity in scripts and it will help to bring closer the common mind and language.
 
 * #### ***CID***:
-    **C**hat or Conversation **ID**entifier. A `BigInt` and unique number that each chat can retrieve with it from database.       
+    **C**hat or Conversation **ID**entifier. A `BigInt` and a unique number that each chat can retrieve with it from the database.       
 * #### ***StarterID***:
-    **Starter** **ID**entifier. A `BigInt` number that identify which user created the chat.
+    **Starter** **ID**entifier. A `BigInt` number that identifies which user created the chat.
 * #### ***FollowerID***:
-    **Follower** **ID**entifier. A `BigInt` number that identify  which user is the other side of chat.
-* #### ***FollowerID***:
-    **Follower** **ID**entifier. A `BigInt` number that identify  which user is the other side of chat.
+    **Follower** **ID**entifier. A `BigInt` number that identifies which user is on the other side of the chat.
 * #### ***MessageSequence***:
      
