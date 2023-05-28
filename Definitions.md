@@ -9,4 +9,22 @@ On this page, I do all the definitions. These create more clarity in scripts and
 * #### ***FollowerID***:
     **Follower** **ID**entifier. A `BigInt` number that identifies which user is on the other side of the chat.
 * #### ***MessageSequence***:
+* #### ***EventSequence***:
+* #### ***PinnedMessages***:
+* #### ***StarterStartSequence***:
+* #### ***StarterDeliveredSequence***:
+* #### ***StarterSeenSequence***:
+* #### ***StarterBadge***:
+* #### ***StarterIsMuted***:
+* #### ***StarterIsBlocked***:
+* #### ***StarterIsDeleted***:
+* #### ***FollowerStartSequence***:
+* #### ***FollowerDeliveredSequence***:
+* #### ***FollowerSeenSequence***:
+* #### ***FollowerBadge***:
+* #### ***FollowerIsMuted***:
+* #### ***FollowerIsBlocked***:
+* #### ***FollowerIsDeleted***:
+
+
      
