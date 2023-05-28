@@ -4,4 +4,4 @@ Luna
 
 luna the moon
 =============
-`Luna the Moon` is one of the cartons that my boy loves and since I love his, so I decide to name this project: LUNA!
+`Luna the Moon` is one of the cartons that my boy loves and since I love his, so I decided to name this project: LUNA!
