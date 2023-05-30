@@ -1,7 +1,14 @@
 Draft
 ====
 On this page, I do all the definitions. These create more clarity in scripts and it will help to bring closer the common mind and language.
-
+* #### ***Timeline***
+    A timeline is an abstract concept that represents a sorted key-value set of messages. In this concept, the key is a number that we named message-sequence and the value is the message metadata and message body. 
+* #### ***MessageID***
+    Each message in the timeline has an ID named message-id or message-sequence that is a `BigInt` number and represents the precise position of a message in the timeline. 
+* #### ***Starter***
+    Numeric identifier of person that creates conversation. This ID is a `BigInt`.
+* #### ***Follower***
+    Numeric identifier of the person that a conversation has been created with her or his.
 * #### ***CID***:
     **C**hat or **C**onversation **ID**entifier. A `BigInt` and a unique number that each chat can retrieve with it from the database.       
 * #### ***StarterID***:
@@ -21,20 +28,28 @@ On this page, I do all the definitions. These create more clarity in scripts and
 * #### ***StarterSeenSequence***:
     A `BigInt` number points to the last message-id that the starter has seen it.
 * #### ***StarterBadge***:
-    A `BigInt` number counts the total messages the starter has not seen them.
+    A `BigInt` number counts the total number of messages the starter has not seen them.
 * #### ***StarterIsMuted***:
     A `Boolean` represents a starter that has been muted by the follower.
 * #### ***StarterIsBlocked***:
     A `Boolean` represents a starter that has been blocked by the follower.
 * #### ***StarterIsDeleted***:
-    A `Boolean` represents that a starter has deleted her | his conversation
+    A `Boolean` represents that a starter has deleted her | his conversation.
 * #### ***FollowerStartSequence***:
+    A `BigInt` number points to a message-id. When the follower creates a conversation for the first time, this number is 1 (points to action message-id). Since we don't delete a conversation permanently if the follower removes his conversation and creates it again, this number point to the last sequence of the timeline (points to action message-id). With this approach, the follower sees the timeline clean so that no message exists in the timeline.
 * #### ***FollowerDeliveredSequence***:
+    A `BigInt` number points to the last message-id that has been delivered to the follower's client application.
 * #### ***FollowerSeenSequence***:
+    A `BigInt` number points to the last message-id that the follower has seen it.
 * #### ***FollowerBadge***:
+    A `BigInt` number counts the total number of messages the follower has not seen them.
 * #### ***FollowerIsMuted***:
+    A `Boolean` represents a follower that has been muted by the starter.
 * #### ***FollowerIsBlocked***:
+    A `Boolean` represents a follower that has been blocked by the starter.
 * #### ***FollowerIsDeleted***:
+    A `Boolean` represents that a follower has deleted her | his conversation.
+    
 
 
      
