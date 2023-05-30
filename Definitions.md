@@ -17,11 +17,17 @@ On this page, I do all the definitions. These create more clarity in scripts and
 * #### ***StarterStartSequence***:
     A `BigInt` number points to a message-id. When the starter creates a conversation for the first time, this number is 1 (points to action message-id). Since we don't delete a conversation permanently if the starter removes his conversation and creates it again, this number point to the last sequence of the timeline (points to action message-id). With this approach, the starter sees the timeline clean so that no message exists in the timeline.     
 * #### ***StarterDeliveredSequence***:
+    A `BigInt` number points to the last message-id that has been delivered to the starter's client application.
 * #### ***StarterSeenSequence***:
+    A `BigInt` number points to the last message-id that the starter has seen it.
 * #### ***StarterBadge***:
+    A `BigInt` number counts the total messages the starter has not seen them.
 * #### ***StarterIsMuted***:
+    A `Boolean` that represents a starter has been muted by the follower.
 * #### ***StarterIsBlocked***:
+    A `Boolean` that represents a starter has been blocked by the follower.
 * #### ***StarterIsDeleted***:
+    A `Boolean` represents that a starter has deleted her | his conversation
 * #### ***FollowerStartSequence***:
 * #### ***FollowerDeliveredSequence***:
 * #### ***FollowerSeenSequence***:
