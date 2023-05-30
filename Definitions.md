@@ -9,11 +9,11 @@ On this page, I do all the definitions. These create more clarity in scripts and
 * #### ***FollowerID***:
     **Follower** **ID**entifier. A `BigInt` number that identifies which user is on the other side of the chat.
 * #### ***MessageSequence***:
-    A `BigInt` number that defines message position in the timeline.
+    A `BigInt` number defines the message position in the timeline.
 * #### ***EventSequence***:
-    A `BigInt` number that counts events that happened on the timeline. When the user edits or deletes one message, the server increases this sequence number by one. Since we do not want to inform the client precisely for each event, with use of this sequence server informs the client that the timeline has one or more events and old messages that the client caches are not valid, and the client must expire all messages and get the required message based on user requirement.
+    A `BigInt` number counts events that happened on the timeline. When the user edits or deletes one message, the server increases this sequence number by one. Since we do not want to inform the client precisely for each event, with use of this sequence server informs the client that the timeline has one or more events and old messages that the client caches are not valid, and the client must expire all messages and get the required message based on user requirement.
 * #### ***PinnedMessages***:
-    A JSON array that holds a list of message IDs.
+    A JSON array holds a list of message IDs.
 * #### ***StarterStartSequence***:
     A `BigInt` number points to a message-id. When the starter creates a conversation for the first time, this number is 1 (points to action message-id). Since we don't delete a conversation permanently if the starter removes his conversation and creates it again, this number point to the last sequence of the timeline (points to action message-id). With this approach, the starter sees the timeline clean so that no message exists in the timeline.     
 * #### ***StarterDeliveredSequence***:
@@ -23,9 +23,9 @@ On this page, I do all the definitions. These create more clarity in scripts and
 * #### ***StarterBadge***:
     A `BigInt` number counts the total messages the starter has not seen them.
 * #### ***StarterIsMuted***:
-    A `Boolean` that represents a starter has been muted by the follower.
+    A `Boolean` represents a starter that has been muted by the follower.
 * #### ***StarterIsBlocked***:
-    A `Boolean` that represents a starter has been blocked by the follower.
+    A `Boolean` represents a starter that has been blocked by the follower.
 * #### ***StarterIsDeleted***:
     A `Boolean` represents that a starter has deleted her | his conversation
 * #### ***FollowerStartSequence***:
