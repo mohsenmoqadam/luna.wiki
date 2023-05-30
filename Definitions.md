@@ -15,6 +15,7 @@ On this page, I do all the definitions. These create more clarity in scripts and
 * #### ***PinnedMessages***:
     A JSON array that holds a list of message IDs.
 * #### ***StarterStartSequence***:
+    A `BigInt` number points to a message-id. When the starter creates a conversation for the first time, this number is 1 (points to action message-id). Since we don't delete a conversation permanently if the starter removes his conversation and creates it again, this number point to the last sequence of the timeline (points to action message-id). With this approach, the starter sees the timeline clean so that no message exists in the timeline.     
 * #### ***StarterDeliveredSequence***:
 * #### ***StarterSeenSequence***:
 * #### ***StarterBadge***:
