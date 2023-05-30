@@ -1,5 +1,3 @@
-Draft
-====
 On this page, I do all the definitions. These create more clarity in scripts and it will help to bring closer the common mind and language.
 * #### ***Timeline***
     A timeline is an abstract concept that represents a sorted key-value set of messages. In this concept, the key is a number that we named message-sequence and the value is the message metadata and message body. 
