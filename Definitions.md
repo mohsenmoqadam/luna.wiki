@@ -48,7 +48,7 @@ On this page, I do all the definitions. These create more clarity in scripts and
 * #### ***FollowerIsDeleted***:
     A `Boolean` represents that a follower has deleted her | his conversation.
 * #### ***KiVi***:
-    A JSON object that provides key-value storage per each message.
+    A JSON object that provides key-value storage per conversation or each message.
     
 
 
