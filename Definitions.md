@@ -1,4 +1,6 @@
 On this page, I do all the definitions. These create more clarity in scripts and it will help to bring closer the common mind and language.
+* #### ***UID***
+    A `BigInt` that identifies Starter or Follower.
 * #### ***CRA***
     The creation time of a conversation or timeline.
 * #### ***MDA***
@@ -26,7 +28,7 @@ On this page, I do all the definitions. These create more clarity in scripts and
 * #### ***StarterStartSequence***:
     A `BigInt` number points to a message-id. When the starter creates a conversation for the first time, this number is 1 (points to action message-id). Since we don't delete a conversation permanently if the starter removes his conversation and creates it again, this number point to the last sequence of the timeline (points to action message-id). With this approach, the starter sees the timeline clean so that no message exists in the timeline.     
 * #### ***StarterDeliveredSequence***:
-    A `BigInt` number points to the last message-id that has been delivered to the starter's client application.
+    A `BigInt` number points to the last message-id delivered to the starter's client application.
 * #### ***StarterSeenSequence***:
     A `BigInt` number points to the last message-id that the starter has seen it.
 * #### ***StarterBadge***:
