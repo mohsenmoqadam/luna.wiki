@@ -1,6 +1,6 @@
 On this page, I do all the definitions. These create more clarity in scripts and it will help to bring closer the common mind and language.
 * #### ***CRA***
-    Creation time of a conversation. 
+    Creation time of a conversation or timeline.
 * #### ***Timeline***
     A timeline is an abstract concept representing a sorted key-value set of messages. In this concept, the key is a number that we named message-sequence and the value is the message metadata and message body. 
 * #### ***MessageID***
