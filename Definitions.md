@@ -55,6 +55,10 @@ On this page, I do all the definitions. These create more clarity in scripts and
     A `Boolean` represents that a follower has deleted her | his conversation.
 * #### ***KiVi***:
     A JSON object that provides key-value storage per conversation or each message.
+* #### ***Objects***:
+    A JSON object that provides key-value storage per each message for all types of media that are attached to a message. 
+* #### ***Actions***:
+    A JSON object that provides key-value storage per each message for all types of actions or emojis that are attached to a message. 
     
 
 
