@@ -13,7 +13,7 @@ On this page, I do all the definitions. These create more clarity in scripts and
     **Starter** **ID**entifier. A `BigInt` number that identifies which user created the chat.
 * #### ***FollowerID***:
     **Follower** **ID**entifier. A `BigInt` number that identifies which user is on the other side of the chat.
-* #### ***MessageSequence***:
+* #### ***LastMessageSequence***:
     A `BigInt` number defines the last message position in the timeline.
 * #### ***EventSequence***:
     A `BigInt` number counts events that happened on the timeline. When the user edits or deletes one message, the server increases this sequence number by one. Since we do not want to inform the client precisely for each event, with use of this sequence server informs the client that the timeline has one or more events and old messages that the client caches are not valid, and the client must expire all messages and get the required message based on user requirement.
